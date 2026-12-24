@@ -1,0 +1,88 @@
+{
+  "native": {
+    "branch": "repro/va035-dg/e2e-native",
+    "commit": "259bdccd9b5d2cc17eefb22e22c440eb224232c4",
+    "paths": [
+      "LICENSE",
+      "afd_va035_offline.sh",
+      "recipe/npu/va035",
+      "afd_plugin"
+    ],
+    "sha256": "8eeed31af5e8374c51dc96aff101d1c43f1084ad088021fed21c8ed8e1ae1419",
+    "files": 160
+  },
+  "B": {
+    "branch": "repro/va035-dg/e2e-b",
+    "commit": "911efcd6e468ddc01aab02b96a54ca13df9fb3ed",
+    "paths": [
+      "LICENSE",
+      "afd_va035_offline.sh",
+      "recipe/npu/va035",
+      "afd_plugin",
+      "csrc/npu/deep_gemm"
+    ],
+    "sha256": "e44fe74fd2b6a0f9410505d5ca81340eb15d15b20d2fe80ec4b1bc8e2f89d816",
+    "files": 246,
+    "framework": "c30f743fab847ec2e45571dae4a0d830ae484ff3194b50170f1b296870d35056",
+    "operator_manifest_sha256": "ae53e2ac7eacbec01ac30e93f478fbc346d0ad864d121f8f96ac611e7008417a",
+    "limit": 1
+  },
+  "M": {
+    "branch": "repro/va035-dg/e2e-m",
+    "commit": "ad29129273165823d797b158be094b6151177e72",
+    "paths": [
+      "LICENSE",
+      "afd_va035_offline.sh",
+      "recipe/npu/va035",
+      "afd_plugin",
+      "csrc/npu/deep_gemm"
+    ],
+    "sha256": "b08b2ee3847ac7e298334bb5f6fed3f18b9b546508cde1bedafa791c6fbc727f",
+    "files": 246,
+    "framework": "c30f743fab847ec2e45571dae4a0d830ae484ff3194b50170f1b296870d35056",
+    "operator_manifest_sha256": "8859e75ec8c143c6ced10a34705a63f9de6aa84959776738d5b779972938debf",
+    "limit": 4
+  },
+  "S": {
+    "branch": "repro/va035-dg/e2e-s",
+    "commit": "371887f9f25a8ee0e061144724399bfa3a714187",
+    "paths": [
+      "LICENSE",
+      "afd_va035_offline.sh",
+      "recipe/npu/va035",
+      "afd_plugin",
+      "csrc/npu/deep_gemm"
+    ],
+    "sha256": "b9d9628c46252168c77590c4b4688e01b23d02d558999b173920a15fd4808969",
+    "files": 248,
+    "framework": "c30f743fab847ec2e45571dae4a0d830ae484ff3194b50170f1b296870d35056",
+    "operator_manifest_sha256": "394a4ddac5f217a002b6b8ed1fb66c3981573c775fbee50c33a5eb9a10eac0a2",
+    "limit": 1
+  },
+  "MS": {
+    "branch": "repro/va035-dg/e2e-ms",
+    "commit": "abe9ef2ba883503a63923885da84aa546470c80a",
+    "paths": [
+      "LICENSE",
+      "afd_va035_offline.sh",
+      "recipe/npu/va035",
+      "afd_plugin",
+      "csrc/npu/deep_gemm"
+    ],
+    "sha256": "6d1eccd202ad66412c87c6feda3473e913879fc7dc16ad6dac1921078fcb73ae",
+    "files": 248,
+    "framework": "c30f743fab847ec2e45571dae4a0d830ae484ff3194b50170f1b296870d35056",
+    "operator_manifest_sha256": "1300d16d397df58c5e4776c5d0e0f30e2d1210e2ff22b863ae6132c5edc1228a",
+    "limit": 4
+  },
+  "op": {
+    "branch": "repro/va035-dg/op-base",
+    "commit": "7680aa97cff37e6087826563fc7d3b47a4353862",
+    "paths": [
+      "LICENSE",
+      "csrc/npu/deep_gemm"
+    ],
+    "sha256": "40da6ad514e31cd16cb4193fed46b2042004588630d0401f5361e5571d433ad1",
+    "files": 80
+  }
+}

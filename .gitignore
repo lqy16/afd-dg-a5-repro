@@ -1,0 +1,7 @@
+/sources/
+/work/
+/reports/
+/dist/
+**/__pycache__/
+.ruff_cache/
+*.pyc
